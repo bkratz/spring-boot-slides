@@ -1,8 +1,8 @@
 # Lesson configuration for repository import
 # This file defines the lesson metadata that will be synced to the platform
 
-name: Advanced Concepts
-position: 2
+name: Welcome
+position: 1
 
 # Trainer (use email or slug to match existing trainer)
 trainer: trainer@workshops.de
@@ -29,4 +29,3 @@ codesandbox_enabled: false
 
 # Status
 deprecated: false
-

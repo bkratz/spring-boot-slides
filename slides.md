@@ -22,9 +22,9 @@ src: ./00-index.md
 ---
 
 ---
-src: ./lessons/01-example-lesson/01-example-lesson.md
+src: ./lessons/01-welcome/01-welcome.md
 ---
 
 ---
-src: ./lessons/02-advanced-concepts/02-advanced-concepts.md
+src: ./lessons/02-introduction/02-introduction.md
 ---

@@ -33,7 +33,7 @@ const instance = new Feature(config);
 
 Now implement the core functionality:
 
-```typescript {2-4|6-10|12}
+```typescript {2-4|6-11|13}
 class ExampleService {
   constructor(private config: Config) {
     // Initialize with config
@@ -121,5 +121,3 @@ Best for: Production apps
 </div>
 
 </div>
-
-
