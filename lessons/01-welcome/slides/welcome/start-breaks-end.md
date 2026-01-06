@@ -1,5 +1,6 @@
 ---
 layout: two-cols
+title: Start, finish, breaks
 ---
 
 <div class="flex items-center justify-center h-full">

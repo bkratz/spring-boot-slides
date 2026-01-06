@@ -18,29 +18,13 @@ theme: "@workshops.de/slidev-theme"
 addons:
   - window-mockup
   - slidev-addon-tldraw
+layout: center  
 ---
 
-# Part 1 - Introduction
-<style>
-h1 {
-  --uno: 'flex items-center justify-center h-full text-[var(--slidev-theme-primary)]';
-}
-</style>
+# Part 1 - Introduction{.text-[var(--slidev-theme-primary)]}
 
 ---
-src: ./slides/basics/why.md
----
-
----
-src: ./slides/basics/what.md
----
-
----
-src: ./slides/basics/how.md
----
-
----
-src: ./slides/basics/what-if.md
+src: ./slides/basics/basics.md
 ---
 
 ---
@@ -49,6 +33,7 @@ src: ./slides/basics/task-create-project.md
 
 ---
 layout: end
+title: Ask me anything
 ---
 
 <h1><ph:question />&nbsp;ASK ME ANYTHING</h1>
@@ -64,3 +49,7 @@ h1 {
   --uno: 'flex items-center justify-center h-full text-5xl font-bold text-[var(--slidev-theme-primary)]';
 }
 </style>
+
+---
+src: ./slides/rest-api/rest-api.md
+---

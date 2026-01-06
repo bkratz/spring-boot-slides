@@ -1,3 +1,7 @@
+---
+title: Example Project
+---
+
 ## Workshop Example Project: Ticketeer
 ### A ticket order application
 
@@ -24,11 +28,12 @@ architecture-beta
 
 ---
 layout: center
+title: Required tools installed?
 ---
-# [Did you]{style="color:white"} install **[the required tools?]{style="color:white"}**
+# Did you <span class="highlight">install</span> **the required tools?**
 
 <style>
-h1 {
+h1 .highlight {
   --uno: 'text-[var(--slidev-theme-primary)]';
 }
 strong {
@@ -38,13 +43,17 @@ strong {
 
 ---
 layout: center
+title: Ask questions
 ---
-<h1><ph:question /></h1>
 
-# [Don't hesitate to]{style="color:white"}&nbsp;**FREQUENTLY**&nbsp;[ask questions!]{style="color:white"}
+# <ph-question />
+# Don't hesitate to&nbsp;<span class="highlight">FREQUENTLY</span>&nbsp;ask questions!
 
 <style>
-h1 {
-  --uno: 'flex items-center justify-center h-full text-4xl font-bold text-[var(--slidev-theme-primary)]';
+h1:has(svg.slidev-icon) {
+  --uno: 'center h-full grid place-content-center';
+}
+h1 .highlight {
+  --uno: 'text-[var(--slidev-theme-primary)]';
 }
 </style>

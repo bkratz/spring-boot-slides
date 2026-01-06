@@ -24,13 +24,14 @@ h1 {
 
 ---
 layout: center
+title: Coding emphasis
 ---
 
-## [40%]{style="color:white"} Presentation -
-# **[60%]{style="color:white"} Coding**
+## 40% <span class="highlight">Presentation</span> -
+# **60% <span class="highlight">Coding</span>**
 
 <style>
-h1, h2 {
+h1 .highlight, h2 .highlight {
   --uno: 'text-[var(--slidev-theme-primary)]';
 }
 strong {
